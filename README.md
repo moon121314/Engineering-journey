@@ -3,14 +3,15 @@
 Python Backend Engineer track → Advanced Backend → MLOps → AI Engineering.
 
 ## Current Focus
-- **Lesson:** 01 — Guard clauses & input validation
-- **Status:** Practice in progress
-- **Last exam score:** —
+- **Lesson:** 02 — Exception handling (starting)
+- **Status:** Ready to begin
+- **Last exam score:** 87% (Lesson 1)
 
 ## Progress Dashboard
 | Lesson | Status | Exam Score | Weakness |
 |---|---|---|---|
-| 01 Guard clauses | In progress | — | — |
+| 01 Guard clauses | ✅ Complete | 87% | Explanation depth |
+| 02 Exceptions | 🔄 Next | — | — |
 
 ## Learning Streak
 - Days committed: **1**
